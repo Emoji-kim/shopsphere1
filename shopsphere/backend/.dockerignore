@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.git/
+.gitignore
+tests/
+docs/
+*.db
+instance/
+uploads/*
+!uploads/.gitkeep
+README.md
+shopsphere-build-prompt.md
